@@ -10,4 +10,8 @@ Karthik m
 - Collaboration using pull requests
 - Backend fundamentals
 ## Fun Fact
-I enjoy learning while listening to music ��
+I enjoy learning while listening to music ��## Hobbies
+- 
+## Hobbies
+- Coding small projects
+- Reading tech blogs
